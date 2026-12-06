@@ -1,7 +1,7 @@
 export default function NavLinks({ navlink }) {
   return (
     <>
-      <a href="#" className="font-bold flex flex-row text-xl">
+      <a href="#" className="font-semibold flex flex-row text-xl">
         {navlink}
       </a>
     </>
