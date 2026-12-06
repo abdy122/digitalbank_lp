@@ -17,16 +17,16 @@ export default function Header() {
     setIsOpen((prev) => !prev);
   };
   return (
-    <nav>
-      <div className="flex justify-between p-8 items-center">
+    <nav className="">
+      <div className="z-20 sticky bg-white flex justify-between p-8 items-center">
         <img src={logo} className="w-[200px]" />
         <button aria-expanded={isOpen} onClick={handleClick}>
           <img src={isOpen ? closeIcon : Hamburger} className="w-8 h-4" />
         </button>
       </div>
       {isOpen && (
-        <ul>
-          <li className="flex gap-4 flex-col lg:flex-row items-center bg-amber-200 m-8 p-8 rounded-[6px]">
+        <ul className="absolute w-full ">
+          <li className=" relative z-20 flex gap-4 flex-col lg:flex-row items-center bg-white m-8 py-12 rounded-[6px]">
             {navbarLinks.map((link) => (
               <NavLinks key={link.id} navlink={link.name} />
             ))}
