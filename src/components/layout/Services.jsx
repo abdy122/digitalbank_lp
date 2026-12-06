@@ -35,7 +35,7 @@ export default function Services() {
     <section className="py-14 px-8 flex text-center flex-col items-center bg-gray-100">
       <div className="flex flex-col items-center gap-6">
         <h1 className="text-[2.7rem] leading-none ">Why choose Digitalbank?</h1>
-        <p className="w-[35ch]">
+        <p className="w-[35ch] text-gray-500 font-medium">
           We leverage Open Banking to turn your bank account into your financial
           hub. Control your finances like never before.
         </p>

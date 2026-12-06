@@ -8,24 +8,35 @@ import NavLinks from "../ui/NavLinks";
 import RequestBtn from "../ui/RequestBtn";
 export default function Footer() {
   const navbarLinks = [
-    { id: 1, name: "Home" },
-    { id: 2, name: "About" },
-    { id: 3, name: "Contact" },
-    { id: 4, name: "Blog" },
-    { id: 5, name: "Carrers" },
+    { id: 1, name: "About Us" },
+    { id: 2, name: "Contact" },
+    { id: 3, name: "Blog" },
+    { id: 4, name: "Carrers" },
+    { id: 5, name: "Support" },
+    { id: 6, name: "Privacy Policy" },
   ];
   return (
     <footer className="bg-[#2d314e] py-16 flex flex-col items-center gap-8">
       <img src={logoLight} className="w-52" />
       <div className="flex justify-center gap-6 [&_img]:w-6">
-        <img src={fbIcon} />
-        <img src={youtubeIcon} />
-        <img src={twitterIcon} />
-        <img src={pinterestIcon} />
-        <img src={igIcon} />
+        <a href="#">
+          <img src={fbIcon} />
+        </a>
+        <a href="#">
+          <img src={youtubeIcon} />
+        </a>
+        <a href="#">
+          <img src={twitterIcon} />
+        </a>
+        <a href="#">
+          <img src={pinterestIcon} />
+        </a>
+        <a href="#">
+          <img src={igIcon} />
+        </a>
       </div>
       <ul className=" w-full ">
-        <li className=" z-20 flex gap-4 flex-col lg:flex-row items-center rounded-[6px] text-white">
+        <li className=" z-20 flex gap-4 flex-col lg:flex-row items-center rounded-[6px] text-gray-300">
           {navbarLinks.map((link) => (
             <NavLinks key={link.id} navlink={link.name} />
           ))}

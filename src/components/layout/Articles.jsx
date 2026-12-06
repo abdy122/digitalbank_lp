@@ -27,7 +27,7 @@ export default function Articles() {
       author: "Wilson Hutton",
       title: "Take your Digitalbank card wherever you go",
       description:
-        "TWe want you to enjoy your travels. This is why we don’t charge any fees on purchases while you’re abroad. We’ll even show you …",
+        "The want you to enjoy your travels. This is why we don’t charge any fees on purchases while you’re abroad. We’ll even show you …",
     },
     {
       id: 4,
@@ -40,7 +40,7 @@ export default function Articles() {
   ];
 
   return (
-    <section className="flex flex-col gap-14 items-center my-16">
+    <section className="flex flex-col gap-14 items-center my-24">
       <h1 className="text-5xl">Latest Articles</h1>
       {articleCard.map((card) => (
         <ArticlesCard
