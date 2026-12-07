@@ -32,15 +32,15 @@ export default function Services() {
     },
   ];
   return (
-    <section className="py-14 px-8 flex text-center flex-col items-center bg-gray-100">
-      <div className="flex flex-col items-center gap-6">
+    <section className="py-14 px-8 flex text-center flex-col items-center bg-gray-100 lg:items-start lg:px-48 lg:gap-16">
+      <div className="flex flex-col items-center gap-6 lg:text-left lg:items-start lg:gap-12 ">
         <h1 className="text-[2.7rem] leading-none ">Why choose Digitalbank?</h1>
-        <p className="w-[35ch] text-gray-500 font-medium">
+        <p className="lg:text-left w-[35ch] text-gray-500 font-medium lg:w-[63ch] lg:text-2xl">
           We leverage Open Banking to turn your bank account into your financial
           hub. Control your finances like never before.
         </p>
       </div>
-      <div>
+      <div className="lg:flex lg:text-left lg:gap-8">
         {serviceCard.map((card) => (
           <ServiceCard
             key={card.id}

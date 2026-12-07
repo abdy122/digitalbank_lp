@@ -40,17 +40,19 @@ export default function Articles() {
   ];
 
   return (
-    <section className="flex flex-col gap-14 items-center my-24">
-      <h1 className="text-5xl">Latest Articles</h1>
-      {articleCard.map((card) => (
-        <ArticlesCard
-          key={card.id}
-          img={card.image}
-          auth={card.author}
-          titl={card.title}
-          desc={card.description}
-        />
-      ))}
+    <section className="flex flex-col gap-14 items-center my-24 lg:w-[80%] lg:mx-auto">
+      <h1 className="text-5xl lg:mr-auto">Latest Articles</h1>
+      <div className="flex flex-col lg:flex-row lg:gap-8">
+        {articleCard.map((card) => (
+          <ArticlesCard
+            key={card.id}
+            img={card.image}
+            auth={card.author}
+            titl={card.title}
+            desc={card.description}
+          />
+        ))}
+      </div>
     </section>
   );
 }
