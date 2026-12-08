@@ -5,22 +5,22 @@ import RequestBtn from "../ui/RequestBtn";
 
 export default function Hero() {
   return (
-    <section className="flex flex-col overflow-hidden lg:min-h-[650px] lg:flex-row">
-      <div className="relative order-1 h-[330px] overflow-hidden lg:order-2 lg:h-[650px] lg:w-1/2">
-        <picture className="absolute inset-0">
+    <section className="flex flex-col  gap-80 lg:gap-0   lg:min-h-[650px] lg:flex-row">
+      <div className="relative order-1 h-[330px] lg:order-2 lg:h-[650px] lg:w-1/2">
+        <picture className="absolute inset-0 lg:right-[-55rem] lg:top-[-200px]">
           <source media="(min-width: 1024px)" srcSet={BgDesktop} />
           <img
             src={BgHero}
             alt=""
             aria-hidden="true"
-            className="h-full w-full object-cover lg:object-[center]"
+            className="h-full w-full lg:w-[70%] object-cover lg:object-[center]"
           />
         </picture>
 
         <img
           src={HeroImg}
           alt="Digitalbank mobile app preview"
-          className="absolute z-10 left-1/2 top-[-70px] w-[520px] max-w-none -translate-x-1/2 lg:top-[-100px] lg:left-[55%] lg:w-[750px]"
+          className="absolute z-10 left-1/2 top-[-70px] w-[520px] max-w-none -translate-x-1/2 lg:right-[-100px] lg:top-[-120px] lg:left-auto lg:w-[720px] lg:translate-x-0"
         />
       </div>
 
